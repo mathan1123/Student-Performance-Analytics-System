@@ -10,7 +10,7 @@ def showweakstd(rf):
     weakstd=weakstd.sort_values(by='Average',ascending=False)
     weakstd = weakstd.reset_index(drop=True)
     weakstd.index = weakstd.index + 1
-    git 
+    
     #display
     st.title("WEAK STUDENTS")
     st.caption("Note: Only students with an average below 45 are shown as weak students.")

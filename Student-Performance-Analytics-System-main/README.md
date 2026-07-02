@@ -16,4 +16,4 @@ Student Performance Analytics System is a Streamlit-based web application built 
 
 ## 🌐 Live Demo
 
-👉 [Click here to view the live app]()
+👉 [Click here to view the live app](https://student-performance-analytics-system-m.streamlit.app/)
